@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.8.3
+
+### Fixed
+
+- In Compact work, a run of commands is one "N tool calls" row again, while
+  Claude works and in the opened window.
+- A command still running in the background keeps its Stop on a folded
+  "N tool calls" row.
+- An expanded run of tool calls stays expanded when its window is folded and
+  opened again.
+
 ## 0.8.2
 
 ### Added
