@@ -1,5 +1,22 @@
 # Changelog
 
+## 0.8.4
+
+### Changed
+
+- **A new Settings menu.** Lists open inside the menu with a way back, on and
+  off settings are switches, and Appearance is grouped.
+- **Reasoning effort on a track.** Pick a level in one click; the Settings
+  button shows it as a small meter.
+- Tool call chain and Compact work turn each other off.
+- Hover hints and menu descriptions are shorter and plainer.
+
+### Fixed
+
+- A long reply quote or file name stretched the message box instead of ending
+  in "…".
+- Hints in the Settings menu popped up on every row the pointer crossed.
+
 ## 0.8.3
 
 ### Fixed

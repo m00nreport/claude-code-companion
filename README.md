@@ -212,7 +212,8 @@ Open the settings menu in the message box to set:
 
 - **Model** - all the models Claude Code offers, plus other Anthropic models you
   add yourself (see `claudeCodeCompanion.olderModels` below).
-- **Reasoning effort** - how hard the model thinks, from low to extra high.
+- **Reasoning effort** - how hard the model thinks, from low to max, picked on
+  a track right in the menu.
 - **Answer style** - Default, Concise, Explanatory, Learning or Proactive, plus
   any style you have written yourself in `.claude/output-styles/`. Concise trims
   the talking rather than the work, Explanatory says why as it goes, Learning
@@ -239,7 +240,8 @@ Open the settings menu in the message box to set:
   - **Plan limit meters** - your 5-hour and weekly limits
   - **Tool call chain** - open tool calls instead of folding them
   - **Compact work** - a turn's steps in a small window while Claude works,
-    then one line that opens to all of them. On until Tool call chain is on
+    then one line that opens to all of them. Turning it on turns Tool call
+    chain off, and the other way round
   - **File previews** - Claude can show you a file right in the chat
   - **Microphone** - speak into the message box instead of typing. Off until
     you turn it on; see the last section of this page for why. It switches
