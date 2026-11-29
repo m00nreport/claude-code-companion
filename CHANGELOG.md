@@ -1,5 +1,30 @@
 # Changelog
 
+## 0.8.2
+
+### Added
+
+- **Compact work.** While Claude works, a turn's steps sit in a small window
+  that shows the newest few; when it is done they fold into one line that
+  opens to all of them. On by default, in Settings > Appearance.
+- **Take back a queued message.** A message still waiting has × to remove it
+  and Edit to put it back in the message box.
+- **Auto-compact in Settings.** Choose how long a conversation gets before it
+  is summarized. Auto keeps Claude Code's own default.
+
+### Changed
+
+- Smoother motion: new text fades in, new rows arrive softly, and plan steps
+  tick and glow as they change.
+- A reply being written no longer shows half-finished formatting.
+
+### Fixed
+
+- A subagent woken again after reopening a conversation now shows as working.
+- A thinking block could appear below the reply it came before.
+- The text slid down when a turn ended.
+- The live strip and a quick command's spinner could blink.
+
 ## 0.8.1
 
 ### Changed

@@ -60,7 +60,7 @@ how the plan is going, and how much each step cost.
   the work now. **Queue** waits until the work is done. You pick the one you want
   for each message. A message that is still waiting says `in queue`, and stops
   saying it the moment Claude picks it up - so you never have to guess whether
-  it landed.
+  it landed. Until then, × takes it back and Edit puts it back in the box.
 
   ![The Sending mid-turn menu, with Steer, Interrupt and Queue](https://raw.githubusercontent.com/m00nreport/claude-code-companion/main/public/features-images/send-modes.png)
 
@@ -223,6 +223,9 @@ Open the settings menu in the message box to set:
   your own `~/.claude/settings.json` is one the panel would otherwise have no
   way to tell you about.
 - **Sending mid-turn** - Steer, Interrupt or Queue (see above).
+- **Auto-compact** - how long a conversation gets before it is summarized:
+  Auto, or at 600K, 400K, 300K or 200K tokens. It applies from the next
+  session.
 - **Radio** - the radio strip above the message box (see above).
 
 ![The model menu, with the models Claude Code offers and older ones you add yourself](https://raw.githubusercontent.com/m00nreport/claude-code-companion/main/public/features-images/settings-models.png)
@@ -235,6 +238,8 @@ Open the settings menu in the message box to set:
   - **Context meter** - how full the context is
   - **Plan limit meters** - your 5-hour and weekly limits
   - **Tool call chain** - open tool calls instead of folding them
+  - **Compact work** - a turn's steps in a small window while Claude works,
+    then one line that opens to all of them. On until Tool call chain is on
   - **File previews** - Claude can show you a file right in the chat
   - **Microphone** - speak into the message box instead of typing. Off until
     you turn it on; see the last section of this page for why. It switches
