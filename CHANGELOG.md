@@ -1,5 +1,23 @@
 # Changelog
 
+## 0.8.6
+
+### Changed
+
+- In Compact work, an error from code Claude ran shows inside the work window and counts as failed on its line.
+
+### Fixed
+
+- Sending a message while a command ran made the Activity strip say it was waiting.
+- In the Activity strip's full view, the start of a long thought could not be scrolled to.
+- A work window's rows jumped when a web search's sources arrived.
+- Reopening a session played every message's entrance at once.
+- Dismissing the sign-in notice or turning the radio off left a blank gap under the text.
+- The Activity strip slowed down as a long thought grew.
+- A call being written showed twice for a moment early in a conversation.
+- The jump-to-bottom arrow stayed when there was nothing left to scroll.
+- A run of calls flashed "running" for calls that ended at once; it now shows after a second.
+
 ## 0.8.5
 
 ### Changed
