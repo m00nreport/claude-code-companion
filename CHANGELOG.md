@@ -1,5 +1,29 @@
 # Changelog
 
+## 0.8.5
+
+### Changed
+
+- In Compact work, a web search stays in the window; opened, it shows its
+  sources as before.
+- Text between steps folds into the window smoothly, and the folded line
+  counts it as notes.
+- A background command's "completed" line folds into the window instead of
+  standing on its own.
+
+### Fixed
+
+- A file being written showed a row at the bottom that vanished as it landed.
+- Coming back to a tab played everything that happened meanwhile at once.
+- A limit warning mid-turn folded the work window and split it in two.
+- An open Thinking or diff closed when a work window formed around it.
+- Older messages faded in when scrolling up a long conversation.
+- The message box kept a wrong height after the panel changed width.
+- The plan pin and the microphone still moved with reduced motion on.
+- With the Activity strip off, nothing showed while a file was written.
+- The Activity strip's last-lines view replayed every line on each update.
+- Closing the Activity strip or the plan left a blank gap under the text.
+
 ## 0.8.4
 
 ### Changed
