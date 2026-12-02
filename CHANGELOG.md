@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.8.8
+
+### Changed
+
+- In Compact work, text between steps stays in the conversation when it is more than a line: a question, a longer note, a heading, code or a table.
+- Claude's answer to a message you send while it works stays in the conversation instead of folding into the work window.
+
+## 0.8.7
+
+### Fixed
+
+- Pointing at Ultracode in Settings made the menu shake on macOS and in a narrow panel.
+
 ## 0.8.6
 
 ### Changed
