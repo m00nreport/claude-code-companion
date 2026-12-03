@@ -225,7 +225,7 @@ Open the settings menu in the message box to set:
   way to tell you about.
 - **Sending mid-turn** - Steer, Interrupt or Queue (see above).
 - **Auto-compact** - how long a conversation gets before it is summarized:
-  Auto, or at 600K, 400K, 300K or 200K tokens. It applies from the next
+  Auto, or at 1M, 600K, 400K, 300K or 200K tokens. It applies from the next
   session.
 - **Radio** - the radio strip above the message box (see above).
 

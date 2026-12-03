@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.8.9
+
+### Added
+
+- Auto-compact in Settings offers 1M tokens.
+- The context tooltip says who set the auto-compact window.
+
+### Fixed
+
+- Auto-compact's Auto said it waited until the conversation was nearly full.
+- A new session's context percentage showed 1M before the first message, then changed.
+
 ## 0.8.8
 
 ### Changed
