@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.8.10
+
+### Added
+
+- In auto mode, an action whose safety check could not run asks you instead of being refused. Its card opens on Deny.
+
+### Fixed
+
+- In Compact work, Claude's answer to a message you sent while it worked could still fold into the work window.
+- The Activity strip said it was waiting while a command started before your message was still running.
+- Recent Sessions could mark a session from the desktop app as Remote.
+
 ## 0.8.9
 
 ### Added
