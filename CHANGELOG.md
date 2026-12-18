@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.8.11
+
+### Added
+
+- **Fast mode in Settings.** A switch under Switches, with what you have spent of your usage credits this month beside it. Every new tab starts with it off.
+
+### Fixed
+
+- A usage warning moved under every new message instead of staying where it was said.
+- A warning about the Fable limit called it the 7-day limit.
+- Dictation could drop words in a second language mixed into a sentence.
+
 ## 0.8.10
 
 ### Added
