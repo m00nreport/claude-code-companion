@@ -7,6 +7,7 @@
 - A usage warning already shown appeared again in every new session.
 - A reopened session showed only what came after its last compaction.
 - Rewind on a message sent more than once could pick an earlier turn in a session compacted while idle.
+- The Fast mode row in Settings showed no figure until the tab's first usage reading, and could lose it after a turn. Opening Settings now fetches fresh figures.
 
 ## 0.8.11
 
