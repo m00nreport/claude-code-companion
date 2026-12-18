@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.8.12
+
+### Fixed
+
+- A usage warning already shown appeared again in every new session.
+- A reopened session showed only what came after its last compaction.
+- Rewind on a message sent more than once could pick an earlier turn in a session compacted while idle.
+
 ## 0.8.11
 
 ### Added
